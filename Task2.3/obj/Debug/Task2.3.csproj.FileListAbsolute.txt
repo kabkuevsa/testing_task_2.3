@@ -1,0 +1,11 @@
+C:\Users\saidk\source\repos\Task2.3\Task2.3\bin\Debug\Task2.3.exe.config
+C:\Users\saidk\source\repos\Task2.3\Task2.3\bin\Debug\Task2.3.exe
+C:\Users\saidk\source\repos\Task2.3\Task2.3\bin\Debug\Task2.3.pdb
+C:\Users\saidk\source\repos\Task2.3\Task2.3\bin\Debug\Newtonsoft.Json.dll
+C:\Users\saidk\source\repos\Task2.3\Task2.3\bin\Debug\Newtonsoft.Json.xml
+C:\Users\saidk\source\repos\Task2.3\Task2.3\obj\Debug\Task2.3.csproj.AssemblyReference.cache
+C:\Users\saidk\source\repos\Task2.3\Task2.3\obj\Debug\Task2.3.csproj.CoreCompileInputs.cache
+C:\Users\saidk\source\repos\Task2.3\Task2.3\obj\Debug\Task2.3.csproj.Up2Date
+C:\Users\saidk\source\repos\Task2.3\Task2.3\obj\Debug\Task2.3.exe
+C:\Users\saidk\source\repos\Task2.3\Task2.3\obj\Debug\Task2.3.pdb
+C:\Users\saidk\source\repos\Task2.3\Task2.3\obj\Debug\Task2.3.exe.config
